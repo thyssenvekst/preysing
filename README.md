@@ -21,6 +21,9 @@ Erzeugt mit `python3 -I _werkzeuge/build.py` (Daten: `_werkzeuge/angebote.json`,
 - **Bosley:** weit gesperrte Versalien als Rubriken, Rot als Linie, „Selling / Buying / Relocating with us“ → Rubrikzeilen mit Bemaßungslinie, Eigentümer-Pfade.
 Nichts davon kopiert (keine Texte, Bilder, Codes).
 
+## Startseite (Überarbeitung 28.11.2026)
+Vollbild-Foto einer echten Altbauwohnung aus dem Bestand (Nr. 699) mit transparenter Kopfzeile, ruhige Überschrift in Source Serif 4 (SIL OFL, lokal), Suchleiste zum echten Objektsystem auf relo-muc.de, Schnellzugriffe 01–04. Erzeugt mit `_werkzeuge/startseite.py`. Die Unterseiten verwenden noch die ursprüngliche Typografie (Instrument Serif).
+
 ## Seiten (14)
 Start, Aktuelle Angebote, Suchauftrag, Immobilie vermieten, Immobilie verkaufen, Wertermittlung, Referenzen, Unternehmen, Kontakt, Selbstauskunft (DE), Self-disclosure (EN), Impressum, Datenschutz, 404.
 
