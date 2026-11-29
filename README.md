@@ -22,7 +22,10 @@ Erzeugt mit `python3 -I _werkzeuge/build.py` (Daten: `_werkzeuge/angebote.json`,
 Nichts davon kopiert (keine Texte, Bilder, Codes).
 
 ## Startseite (Überarbeitung 28.11.2026)
-Vollbild-Foto einer echten Altbauwohnung aus dem Bestand (Nr. 699) mit transparenter Kopfzeile, ruhige Überschrift in Source Serif 4 (SIL OFL, lokal), Suchleiste zum echten Objektsystem auf relo-muc.de, Schnellzugriffe 01–04. Erzeugt mit `_werkzeuge/startseite.py`. Die Unterseiten verwenden noch die ursprüngliche Typografie (Instrument Serif).
+Vollbild-Foto einer echten Altbauwohnung aus dem Bestand (Nr. 699) mit transparenter Kopfzeile, ruhige Überschrift in Source Serif 4 (SIL OFL, lokal), Suchleiste zum echten Objektsystem auf relo-muc.de, Schnellzugriffe 01–04. Erzeugt mit `_werkzeuge/startseite.py`. 
+## Unterseiten (Überarbeitung 29.11.2026)
+Eigenes Stylesheet `assets/css/seiten.css`, Aufbau in `_werkzeuge/seiten.py`. Durchgehend Source Serif 4 (500) + Instrument Sans, keine Kursivbetonungen, keine Brotkrumen, keine Zierlinie. Jeder Seitentyp hat einen eigenen Kopf: Fotoband mit Suchleiste (Angebote, Wohnen, Verkaufen, Kontakt mit Adresskarte), Farbfläche + Foto (Eigentümer, Vermieten, Unternehmen), Formular als Hauptsache neben Foto (Suchauftrag, Wertermittlung), Kennzahlen + Bildmosaik (Referenzen), Dokumentkopf (Selbstauskunft, Impressum, Datenschutz).
+Neu: `wohnen-in-muenchen.html` (Suchablauf, vier Viertel mit Zahlen aus Referenzliste und aktuellen Angeboten, möblierte Angebote) und `eigentuemer.html` (Vermieten, Verkaufen, Wertermittlung, Referenz-Mosaik); beide als „Überblick“ im Menü. Referenzmuster: M Real Estate (Katalog mit Fakten-Tabelle), Greenwood King (Suchleiste, Filterreiter), Sara Schwartz (Viertel, Farbfläche neben Foto), Bosley (Eigentümer-Leistungen, Kennzahlen), Luxury Presence (Neighborhood-Seite, wechselnde Bildformate).
 
 ## Seiten (14)
 Start, Aktuelle Angebote, Suchauftrag, Immobilie vermieten, Immobilie verkaufen, Wertermittlung, Referenzen, Unternehmen, Kontakt, Selbstauskunft (DE), Self-disclosure (EN), Impressum, Datenschutz, 404.
